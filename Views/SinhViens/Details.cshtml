@@ -1,0 +1,7 @@
+@model SinhVien
+@{ ViewData["Title"] = "Chi tiết sinh viên"; }
+<h2>@Model.HoTen</h2>
+<dl class="row"><dt class="col-sm-3">Mã SV</dt><dd class="col-sm-9">@Model.MaSinhVien</dd><dt class="col-sm-3">Lớp</dt><dd class="col-sm-9">@Model.Lop</dd><dt class="col-sm-3">Email</dt><dd class="col-sm-9">@Model.Email</dd></dl>
+<h4>Điểm học phần</h4>
+<table class="table"><thead><tr><th>Học phần</th><th>Tổng kết</th><th>Xếp loại</th><th>Trạng thái</th></tr></thead><tbody>@foreach(var g in Model.DiemHocPhans){<tr><td>@g.HocPhan?.TenHocPhan</td><td>@g.DiemTongKet</td><td>@g.XepLoai</td><td>@g.TrangThai</td></tr>}</tbody></table>
+<a asp-action="Index" class="btn btn-secondary">Quay lại</a>

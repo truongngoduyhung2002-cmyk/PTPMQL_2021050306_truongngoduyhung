@@ -1,0 +1,4 @@
+@model SinhVien
+@{ ViewData["Title"] = "Xóa sinh viên"; }
+<h2>Xóa sinh viên</h2><p>Bạn có chắc muốn xóa <strong>@Model.HoTen</strong>?</p>
+<form asp-action="Delete" method="post"><input type="hidden" asp-for="Id" /><button class="btn btn-danger">Xóa</button> <a asp-action="Index" class="btn btn-secondary">Hủy</a></form>

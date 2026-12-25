@@ -1,0 +1,11 @@
+@model SinhVien
+<div class="row g-3">
+  <div class="col-md-4"><label asp-for="MaSinhVien" class="form-label"></label><input asp-for="MaSinhVien" class="form-control" /><span asp-validation-for="MaSinhVien" class="text-danger"></span></div>
+  <div class="col-md-8"><label asp-for="HoTen" class="form-label"></label><input asp-for="HoTen" class="form-control" /><span asp-validation-for="HoTen" class="text-danger"></span></div>
+  <div class="col-md-3"><label asp-for="NgaySinh" class="form-label"></label><input asp-for="NgaySinh" class="form-control" type="date" /><span asp-validation-for="NgaySinh" class="text-danger"></span></div>
+  <div class="col-md-3"><label asp-for="GioiTinh" class="form-label"></label><select asp-for="GioiTinh" class="form-select"><option>Nam</option><option>Nữ</option><option>Khác</option></select></div>
+  <div class="col-md-3"><label asp-for="Lop" class="form-label"></label><input asp-for="Lop" class="form-control" /><span asp-validation-for="Lop" class="text-danger"></span></div>
+  <div class="col-md-3"><label asp-for="NgayNhapHoc" class="form-label"></label><input asp-for="NgayNhapHoc" class="form-control" type="date" /></div>
+  <div class="col-md-6"><label asp-for="Email" class="form-label"></label><input asp-for="Email" class="form-control" /><span asp-validation-for="Email" class="text-danger"></span></div>
+  <div class="col-md-6"><label asp-for="SoDienThoai" class="form-label"></label><input asp-for="SoDienThoai" class="form-control" /><span asp-validation-for="SoDienThoai" class="text-danger"></span></div>
+</div>

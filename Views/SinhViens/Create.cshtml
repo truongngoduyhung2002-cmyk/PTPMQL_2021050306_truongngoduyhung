@@ -1,0 +1,9 @@
+@model SinhVien
+@{ ViewData["Title"] = "Thêm sinh viên"; }
+<h2>Thêm sinh viên</h2>
+<form asp-action="Create" method="post">
+  <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+  <partial name="_Form" model="Model" />
+  <button class="btn btn-primary">Lưu</button> <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+</form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }
